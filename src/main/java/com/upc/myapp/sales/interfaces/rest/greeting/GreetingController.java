@@ -11,6 +11,6 @@ public class GreetingController {
 
     @GetMapping
     public String greeting(@RequestParam(defaultValue = "Developer")  String name) {
-        return "Hello  " + name + " Wellcome!";
+        return "Hello  " + name + " Wellcome UPECINO!";
     }
 }
